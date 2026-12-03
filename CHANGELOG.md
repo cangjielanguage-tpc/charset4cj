@@ -1,3 +1,6 @@
+## 1.0.7
+- 修改 cjpm.toml target 链接选项
+
 ## 1.0.6
 - 适配 cangjie 1.2.0
 
